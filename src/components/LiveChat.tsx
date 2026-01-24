@@ -147,8 +147,8 @@ Recent activity and detailed records available!`;
     if (lowerInput.includes('support') || lowerInput.includes('help') || lowerInput.includes('contact') || lowerInput.includes('problem')) {
       return `24/7 Support Channels:
 💬 Live Chat: Here with me!
-📧 Email: fairmoniepays@gmail.com
-📱 Telegram: @fairmonie_earning_support
+📧 Email: kelvinmarculy31@gmail.com
+📱 Telegram: @Redpaycustomerservice
 ⚡ Response time: Instant to 24 hours
 
 I'm here to help with any issues!`;

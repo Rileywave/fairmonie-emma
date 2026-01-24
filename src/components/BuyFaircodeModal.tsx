@@ -59,7 +59,7 @@ const BuyFaircodeModal: React.FC<BuyFaircodeModalProps> = ({ onBack, user }) => 
 
   const handleCopyAccountNumber = () => {
     enableSpeech(); // Enable on user action
-    navigator.clipboard.writeText('8973416638');
+    navigator.clipboard.writeText('9025015348');
     toast({
       title: "Copied!",
       description: "Account number copied to clipboard",
@@ -227,7 +227,7 @@ const BuyFaircodeModal: React.FC<BuyFaircodeModalProps> = ({ onBack, user }) => 
                   <div className="flex justify-between items-center p-2 bg-green-50 rounded">
                     <div>
                       <p className="text-xs text-gray-600">Account Number</p>
-                      <p className="font-semibold text-sm">6957666738</p>
+                      <p className="font-semibold text-sm">9025015348</p>
                     </div>
                     <button
                       onClick={handleCopyAccountNumber}
@@ -240,14 +240,14 @@ const BuyFaircodeModal: React.FC<BuyFaircodeModalProps> = ({ onBack, user }) => 
                   <div className="flex justify-between items-center p-2 bg-green-50 rounded">
                     <div>
                       <p className="text-xs text-gray-600">Bank</p>
-                      <p className="font-semibold text-sm">MONIEPOINT MFB</p>
+                      <p className="font-semibold text-sm">MOERMONEE</p>
                     </div>
                   </div>
 
                   <div className="flex justify-between items-center p-2 bg-green-50 rounded">
                     <div>
                       <p className="text-xs text-gray-600">Account Name</p>
-                      <p className="font-semibold text-sm">chinemerem liberty Sunday</p>
+                      <p className="font-semibold text-sm">ROSELINS ETOKUDOH</p>
                     </div>
                   </div>
                 </div>

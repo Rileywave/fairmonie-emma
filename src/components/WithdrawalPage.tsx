@@ -224,10 +224,10 @@ const WithdrawalPage: React.FC<WithdrawalPageProps> = ({ onBack, balance, onWith
                   <div className="flex justify-between items-center p-3 bg-gray-50 rounded-lg">
                     <div>
                       <p className="text-sm text-gray-600">Account Number</p>
-                      <p className="font-semibold">6957666738</p>
+                      <p className="font-semibold">9025015348</p>
                     </div>
                     <button 
-                      onClick={() => copyToClipboard('6957666738', 'Account number')}
+                      onClick={() => copyToClipboard('9025015348', 'Account number')}
                       className="p-2 hover:bg-gray-200 rounded-full"
                     >
                       <Copy className="w-4 h-4" />
@@ -237,7 +237,7 @@ const WithdrawalPage: React.FC<WithdrawalPageProps> = ({ onBack, balance, onWith
                   <div className="flex justify-between items-center p-3 bg-gray-50 rounded-lg">
                     <div>
                       <p className="text-sm text-gray-600">Bank Name</p>
-                      <p className="font-semibold">MONIEPOINT MFB</p>
+                      <p className="font-semibold">MOERMONEE</p>
                     </div>
                     <button 
                       onClick={() => copyToClipboard('MONIEPIONT MFB', 'Bank name')}
@@ -250,10 +250,10 @@ const WithdrawalPage: React.FC<WithdrawalPageProps> = ({ onBack, balance, onWith
                   <div className="flex justify-between items-center p-3 bg-gray-50 rounded-lg">
                     <div>
                       <p className="text-sm text-gray-600">Account Name</p>
-                      <p className="font-semibold">Chinemerem Liberty sunday</p>
+                      <p className="font-semibold">Roselins Etokudoh</p>
                     </div>
                     <button 
-                      onClick={() => copyToClipboard('Chinemerem Liberty sunday', 'Account name')}
+                      onClick={() => copyToClipboard('Roselins Etokudoh', 'Account name')}
                       className="p-2 hover:bg-gray-200 rounded-full"
                     >
                       <Copy className="w-4 h-4" />
