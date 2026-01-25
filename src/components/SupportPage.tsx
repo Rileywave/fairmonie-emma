@@ -10,7 +10,7 @@ interface SupportPageProps {
 
 const SupportPage: React.FC<SupportPageProps> = ({ onBack, onLiveChat }) => {
   const handleTelegramSupport = () => {
-    window.open('https://t.me/Redpaycustomerservice', '_blank');
+    window.open('https://wa.me/2347086242596', '_blank');
   };
 
   const handleEmailSupport = () => {
@@ -47,9 +47,9 @@ const SupportPage: React.FC<SupportPageProps> = ({ onBack, onLiveChat }) => {
                 <Send className="w-6 h-6 text-green-600" />
               </div>
               <div className="flex-1">
-                <h3 className="text-lg font-semibold text-gray-900 mb-1">Telegram Support</h3>
-                <p className="text-sm text-gray-600">Get instant support through our Telegram channel</p>
-                <p className="text-xs text-green-600 mt-1">@fairmonie_earning_support</p>
+                <h3 className="text-lg font-semibold text-gray-900 mb-1">WhatsApp Support</h3>
+                <p className="text-sm text-gray-600">Get instant support through our WhatsApp channel</p>
+                <p className="text-xs text-green-600 mt-1">@+2347086242596</p>
               </div>
             </div>
           </CardContent>
